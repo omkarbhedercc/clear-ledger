@@ -39,3 +39,5 @@ cobc -free -fsyntax-only src/settle.cbl
 ```
 
 See `plan.md` for the full design and the syntax cross-reference to the test suite.
+
+test rerun apps
